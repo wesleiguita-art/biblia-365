@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Biblia en el orden en que sucedió · plan de 365 días</title>
+<meta name="description" content="Plan de lectura cronológica de la Biblia: 1 lectura por día, 365 días, con prompt de estudio para usar con IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2e8;--esc:#231a12;--ouro:#a7832f;--ouro2:#d8b25a;--txt:#2a2118;--sub:#6b5c45;--linha:#e3d8c4;--verde:#168a45}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+section{padding:46px 20px}
+.w{max-width:540px;margin:0 auto}
+.c{text-align:center}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:700;line-height:1.12;text-wrap:balance}
+h1{font-size:34px} h2{font-size:28px} h3{font-size:19px}
+em{font-style:normal;color:var(--ouro)}
+p{font-size:16.5px;line-height:1.6;color:var(--sub);margin-top:14px}
+p b{color:var(--txt)}
+.kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro);font-weight:800}
+.escuro{background:var(--esc);color:#f7f2e8}
+.escuro h1,.escuro h2{color:#f7f2e8} .escuro em{color:var(--ouro2)} .escuro p{color:#d9cdb8} .escuro p b{color:#fff}
+.capa{width:74%;max-width:330px;display:block;margin:26px auto 0;border-radius:6px;box-shadow:0 22px 50px rgba(0,0,0,.55);height:auto}
+.shot{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--linha);box-shadow:0 14px 34px rgba(60,40,10,.18);margin-top:22px}
+.recorte{position:relative;max-height:330px;overflow:hidden;border-radius:10px;margin-top:22px;border:1px solid var(--linha)}
+.recorte img{width:100%;height:auto;display:block}
+.recorte::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,var(--bg))}
+.leg{font-size:13px;color:var(--sub);margin-top:8px;text-align:center}
+.dores{display:grid;gap:10px;margin-top:20px}
+.dores div{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:13px 15px;font-size:15.5px;line-height:1.45}
+.lista{list-style:none;padding:0;margin-top:20px;display:grid;gap:12px}
+.lista li{padding-left:30px;position:relative;font-size:16px;line-height:1.5}
+.lista li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ouro);font-weight:800;font-size:18px}
+.lista li b{color:var(--txt)}
+.escuro .lista li b{color:#fff}
+.oferta{background:#fff;border:2px solid var(--ouro);border-radius:18px;padding:24px 18px;margin-top:24px;text-align:center}
+.valor{font-family:Lora,serif;font-size:58px;font-weight:700;color:var(--txt);line-height:1;margin-top:14px}
+.valor small{display:block;font-family:Inter;font-size:15px;color:var(--sub);font-weight:500;margin-top:6px}
+.btn{display:block;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;font-size:18px;border-radius:14px;padding:18px;margin-top:20px;text-transform:uppercase;box-shadow:0 8px 24px rgba(22,138,69,.35);text-align:center}
+.btn:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.gar{display:flex;gap:14px;align-items:center;text-align:left;margin-top:20px}
+.gar b.s{flex:none;width:70px;height:70px;border-radius:50%;border:3px solid var(--ouro);display:grid;place-items:center;font-family:Lora;font-size:20px;color:var(--ouro);text-align:center;line-height:.95}
+.gar p{margin:0;font-size:14.5px}
+.faq{display:grid;gap:10px;margin-top:18px}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:13px 15px}
+.faq summary{font-weight:700;cursor:pointer;font-size:15.5px}
+.faq p{font-size:15px;margin-top:8px}
+.eras{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:18px}
+.eras span{border:1px solid #5a4630;border-radius:999px;padding:6px 11px;font-size:13px;color:#e9dcc3}
+footer{text-align:center;font-size:12.5px;color:var(--sub);padding:26px 20px 40px}
+</style>
+</head>
+<body>
+<section class="escuro c">
+  <div class="w">
+    <div class="kick" style="color:var(--ouro2)">Plan de lectura cronológica · 365 días</div>
+    <h1 style="margin-top:14px">Lee toda la Biblia en 2027, <em>en el orden en que todo sucedió.</em></h1>
+    <p>1 lectura por día, unos 15 minutos. De Génesis a Apocalipsis, sin perderte y sin atascarte a mitad del camino.</p>
+    <img class="capa" src="img/capa.jpg" alt="Portada del plan La Biblia en el orden en que sucedió" width="910" height="1286">
+    <a class="btn" href="#oferta">Quiero mi plan</a>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2 class="c">Si ya intentaste leer toda la Biblia y <em>te quedaste en el camino</em>, no fue falta de fe.</h2>
+    <div class="dores">
+      <div>Empezaste con ganas en enero y <b>te atascaste en Levítico</b>, entre leyes y sacrificios.</div>
+      <div>Llegaste a los profetas y <b>no sabías en qué época hablaban</b>, ni a quién.</div>
+      <div>Leíste Reyes y Crónicas y sentiste que <b>leías la misma historia dos veces</b>.</div>
+      <div>Perdiste unos días, pensaste que ya habías arruinado el plan y <b>lo dejaste</b>.</div>
+    </div>
+    <p>La Biblia no está ordenada como una línea de tiempo. Está agrupada por tipo de libro. Quien lee del primer libro al último salta de época todo el tiempo.</p>
+  </div>
+</section>
+
+<section class="escuro">
+  <div class="w c">
+    <h2>Toda la historia, <em>en una sola línea.</em></h2>
+    <p>En este plan cada parte entra en el momento en que sucedió. Job aparece en el tiempo de los patriarcas. Los salmos de David, junto con la vida de David. Cada profeta, en el reinado del rey al que habló. Las cartas de Pablo, en medio de los viajes de Hechos.</p>
+    <div class="eras"><span>Orígenes</span><span>Patriarcas</span><span>Éxodo y desierto</span><span>Conquista y jueces</span><span>Reino unido</span><span>Reino dividido</span><span>Caída de Israel y de Judá</span><span>Exilio</span><span>Regreso a Jerusalén</span><span>Vida de Jesús</span><span>Nace la iglesia</span><span>Viajes de Pablo</span><span>Últimas cartas</span><span>Revelación</span></div>
+    <p>Son <b>14 épocas</b> y <b>1.189 capítulos</b>, sin saltar ninguno y sin repetir.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2 class="c">Lo que <em>recibes</em></h2>
+    <ul class="lista">
+      <li><b>El plan de 365 días</b> en PDF, para imprimir o usar en el celular, con una casilla para marcar cada día leído.</li>
+      <li><b>"Lo que vas a ver" en cada lectura:</b> una línea que te ubica antes de abrir la Biblia.</li>
+      <li><b>El mapa de las 14 épocas,</b> para saber en qué parte de la historia estás.</li>
+      <li><b>Prompt de estudio del día:</b> lo copias, lo pegas en ChatGPT u otra IA y recibes el contexto, el resumen, cómo el pasaje apunta a Jesús y una aplicación para tu vida.</li>
+      <li><b>4 prompts extra:</b> cuando no entiendas una parte, culto familiar en 10 minutos, repaso de la semana, personas y lugares.</li>
+    </ul>
+    <div class="recorte"><img src="img/plano.jpg" alt="Página del plan con los días, las lecturas y lo que vas a ver" width="910" height="1286" loading="lazy"></div>
+    <div class="leg">Una página del plan: día, lectura y lo que vas a ver.</div>
+    <div class="recorte"><img src="img/prompt.jpg" alt="Página del prompt de estudio del día" width="910" height="1286" loading="lazy"></div>
+    <div class="leg">El prompt de estudio para usar con inteligencia artificial.</div>
+  </div>
+</section>
+
+<section class="escuro">
+  <div class="w">
+    <h2 class="c">Hecho para que <em>lo termines</em></h2>
+    <ul class="lista">
+      <li><b>15 minutos al día.</b> De 2 a 6 capítulos, equilibrados: el día de salmos cortos tiene más capítulos, el de capítulos largos tiene menos.</li>
+      <li><b>¿Te atrasaste? No empiezas de nuevo.</b> Sigues desde el día en que paraste. El plan es tuyo, no del calendario.</li>
+      <li><b>Sirve con cualquier versión</b> de la Biblia que ya tienes, impresa o en el celular.</li>
+      <li><b>Empiezas cuando quieras.</b> Hoy, la próxima semana o a mitad de año.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <div class="oferta" id="oferta">
+      <div class="kick">Acceso inmediato</div>
+      <h2 style="margin-top:8px">La Biblia en el orden en que sucedió</h2>
+      <ul class="lista" style="text-align:left">
+        <li>Plan de 365 días en PDF</li>
+        <li>Mapa de las 14 épocas</li>
+        <li>Prompt de estudio del día + 4 prompts extra</li>
+      </ul>
+      <div class="valor">US$ 7<small>pago único · en tu moneda local · acceso para siempre</small></div>
+      <a class="btn" id="comprar" href="#oferta">Quiero empezar hoy</a>
+      <div class="gar"><b class="s">7<br>días</b><p>Garantía de 7 días por Hotmart. Si no es para ti, pides el reembolso y recibes todo de vuelta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="w">
+    <h2 class="c">Preguntas</h2>
+    <div class="faq">
+      <details><summary>¿El plan tiene los 66 libros?</summary><p>Sí. Los 66 libros de la Biblia que usan las iglesias evangélicas, de Génesis a Apocalipsis, los 1.189 capítulos.</p></details>
+      <details><summary>¿Necesito saber usar inteligencia artificial?</summary><p>No. El plan funciona solo. El prompt es un extra: si quieres, lo copias, lo pegas en ChatGPT y cambias la lectura del día.</p></details>
+      <details><summary>¿Cómo lo recibo?</summary><p>Justo después del pago, en el correo de la compra, en el área de miembros de Hotmart. Descargas el PDF y lo puedes imprimir.</p></details>
+      <details><summary>¿El orden es exacto?</summary><p>Es aproximado. De algunos libros no se conoce la fecha exacta, y el plan sigue la posición más aceptada. Lo importante es que la historia tenga sentido de principio a fin.</p></details>
+      <details><summary>¿Y si pierdo algunos días?</summary><p>Sigues desde donde paraste. Cada día tiene número, no fecha, justamente para que no te rindas.</p></details>
+    </div>
+    <a class="btn" href="#oferta">Quiero mi plan</a>
+  </div>
+</section>
+
+<footer>Plan de lectura cronológica de la Biblia · 365 días</footer>
+
+<script>
+const CHECKOUT = ''; // link da Hotmart quando o produto for criado
+const PIXEL = '';    // pixel da conta que vai anunciar
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL);fbq('track','PageView');fbq('track','ViewContent',{content_name:'Biblia 365 ES'});}
+document.querySelectorAll('a.btn').forEach(b=>{
+  if(CHECKOUT){ b.href = CHECKOUT + (location.search ? (CHECKOUT.includes('?')?'&':'?') + location.search.slice(1) : '');
+    b.addEventListener('click',()=>{ if(window.fbq) fbq('track','InitiateCheckout',{content_name:'Biblia 365 ES'}); }); }
+  else if(b.id==='comprar') b.addEventListener('click',e=>{e.preventDefault(); alert('Las ventas abren en instantes. ¡Vuelve en un momento!');});
+});
+</script>
+</body>
+</html>
