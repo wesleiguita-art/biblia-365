@@ -148,8 +148,8 @@ footer{text-align:center;font-size:12.5px;color:var(--sub);padding:26px 20px 40p
 <footer>Plan de lectura cronológica de la Biblia · 365 días</footer>
 
 <script>
-const CHECKOUT = ''; // link da Hotmart quando o produto for criado
-const PIXEL = '';    // pixel da conta que vai anunciar
+const CHECKOUT = 'https://pay.hotmart.com/R109342964R'; // Hotmart 9533283 US$ 7
+const PIXEL = '3115709138776300'; // Pixel Ayuno (decisão do Weslei 01/01)
 if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL);fbq('track','PageView');fbq('track','ViewContent',{content_name:'Biblia 365 ES'});}
 document.querySelectorAll('a.btn').forEach(b=>{
   if(CHECKOUT){ b.href = CHECKOUT + (location.search ? (CHECKOUT.includes('?')?'&':'?') + location.search.slice(1) : '');
